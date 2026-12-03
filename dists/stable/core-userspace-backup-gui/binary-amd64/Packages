@@ -83,6 +83,19 @@ Priority: standard
 Description: Sleek, customizable native Wayland desktop shell
  Built directly on Wayland and OpenGL ES without Qt or GTK dependencies.
 
+Package: quickshell
+Version: 0.3.2
+Architecture: amd64
+Maintainer: Tridentu Group <tridentugroup@gmail.com>
+Filename: pool/core-userspace-backup-gui/quickshell_0.3.2_amd64.deb
+Size: 2179860
+MD5sum: 155e0ee20f5cf622b55181de2db88068
+SHA1: 4da97992c05be88ce9f2f5221e75081f6fba4295
+SHA256: 831136aec840755bcfbe03a382f1fa899b1d534a875475e16e1ca9fceb59942f
+Section: gui-standard
+Priority: standard
+Description: Quickshell - a flexible, declarative Wayland desktop shell toolkit built on Qt6 and QML. This package is a core part of the Tridentu 2 GT variant (1.5+)
+
 Package: slangc
 Version: 2026.22
 Architecture: amd64

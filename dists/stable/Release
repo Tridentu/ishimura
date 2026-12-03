@@ -1,12 +1,12 @@
 Architectures: amd64 any
 Codename: stable
 Components: core-kernel core-kernel-drivers core-userspace core-userspace-env core-userspace-backup-gui core-userspace-plasma-gui core-userspace-base alt-kernel
-Date: Tue, 17 Nov 2026 04:02:16 +0000
+Date: Thu, 03 Dec 2026 16:25:18 +0000
 Label: Ishimura Service Pack Repository for Tridentu 2
 Origin: Ishimura
 Suite: stable
 MD5Sum:
- ad9c3822ed830d8c27c05ea3ce4761eb              327 Release
+ 9b035015b6a45ab63c3733e48cc7050c              327 Release
  d4cb06cbae510892987b74b391cb26a2            33121 alt-kernel/Contents-amd64
  be0e2d23c606a4ae6513e5b48a5c42ac             3604 alt-kernel/Contents-amd64.gz
  95e7e49f2e823da12380649e314853c1              600 alt-kernel/binary-amd64/Packages
@@ -19,8 +19,8 @@ MD5Sum:
  b4452cbe77dbe313fdd0e1ee4303788c             1200 core-kernel/binary-amd64/Packages.xz
  345203e0fe4c3a8747d41e77dd6f1558               60 core-userspace-backup-gui/Contents-amd64
  be0e2d23c606a4ae6513e5b48a5c42ac             3604 core-userspace-backup-gui/Contents-amd64.gz
- bfab77cb7ef4f86d789c887ddc91c3e0             4146 core-userspace-backup-gui/binary-amd64/Packages
- 8ad202ec264e18990b90c5d44691fe15             1808 core-userspace-backup-gui/binary-amd64/Packages.xz
+ 39ed27228d7657ba5d9d49440378d182             4705 core-userspace-backup-gui/binary-amd64/Packages
+ 6c86215a512642a5d3135cee2b4a70a6             1972 core-userspace-backup-gui/binary-amd64/Packages.xz
  d4cb06cbae510892987b74b391cb26a2            33121 core-userspace-base/Contents-amd64
  be0e2d23c606a4ae6513e5b48a5c42ac             3604 core-userspace-base/Contents-amd64.gz
  9cd87e5995252fedde752ed16faccd13             1355 core-userspace-base/binary-amd64/Packages
@@ -38,7 +38,7 @@ MD5Sum:
  1ba80e9c4abc7890d663b8a44151e400             1570 core-userspace/binary-amd64/Packages
  9e49d6ad2168902eaca3e1585172ebaa              920 core-userspace/binary-amd64/Packages.xz
 SHA1:
- f5c600b80c8bfcd5eced696460415087a6101a4a              327 Release
+ d7b6d33608c8a4cdfe0b370ae3e8438a53e43cb5              327 Release
  b51683a8931976c548b41c193cb6070c60d865ac            33121 alt-kernel/Contents-amd64
  2aaf89b314554e5b93e6de8d9e834c22db999431             3604 alt-kernel/Contents-amd64.gz
  cdf772def6eda945ca3a93c6fc640f32d46bbf1c              600 alt-kernel/binary-amd64/Packages
@@ -51,8 +51,8 @@ SHA1:
  26954a3f8e18f25d19e0b7ad529328f5c2917542             1200 core-kernel/binary-amd64/Packages.xz
  1be5612e343fb8f672f91548ed6013e0ccaf954c               60 core-userspace-backup-gui/Contents-amd64
  2aaf89b314554e5b93e6de8d9e834c22db999431             3604 core-userspace-backup-gui/Contents-amd64.gz
- 69cddef936ec1db313cc6d6e653ae5d550bb33c0             4146 core-userspace-backup-gui/binary-amd64/Packages
- 2efa299fd68559e41b7a17816e1fafbce23a0e3f             1808 core-userspace-backup-gui/binary-amd64/Packages.xz
+ 6d6b3a890b5da7bb6df3ec32609b4440e899f603             4705 core-userspace-backup-gui/binary-amd64/Packages
+ c4d8735322a6982a20861ccbea1130e53fd2226a             1972 core-userspace-backup-gui/binary-amd64/Packages.xz
  b51683a8931976c548b41c193cb6070c60d865ac            33121 core-userspace-base/Contents-amd64
  2aaf89b314554e5b93e6de8d9e834c22db999431             3604 core-userspace-base/Contents-amd64.gz
  4b5898a2dc67b95a0ddf5c4e2f1e2531504e8d25             1355 core-userspace-base/binary-amd64/Packages
@@ -70,7 +70,7 @@ SHA1:
  8d7e8ffda83f07a85208f016e407ae3601b7a572             1570 core-userspace/binary-amd64/Packages
  47538c945983510a16493ac39f3def4fb54c75da              920 core-userspace/binary-amd64/Packages.xz
 SHA256:
- bdf8b76e0d676168d75e174d0d5d1d40d71d487d5f2b820f51515f8498b06b4a              327 Release
+ c901a5a425184b739c3a4ef5e5fb1afca0bfd52915e14af3acb6ec6a56e515dc              327 Release
  fe57ac174f7769c6da69f462259868e4ca7e44a7f047dae409d7189a7307cc09            33121 alt-kernel/Contents-amd64
  29e3c9325d2e627524a5ec1b2d5a48813a481386957fc0d59dfab6b6a86319ba             3604 alt-kernel/Contents-amd64.gz
  4b37c42df08ff52e54c2310541619e7acb5fabbc94f727bfd59b9b5049d701a3              600 alt-kernel/binary-amd64/Packages
@@ -83,8 +83,8 @@ SHA256:
  1b6e99780db46a628d6cbac3e801a869ced9f9b2e071cba9c4a9fb193d8fcf39             1200 core-kernel/binary-amd64/Packages.xz
  696c44715c1907e65eef7445b9e1dfb8ec4646f7acf50537c795635eea30b04e               60 core-userspace-backup-gui/Contents-amd64
  29e3c9325d2e627524a5ec1b2d5a48813a481386957fc0d59dfab6b6a86319ba             3604 core-userspace-backup-gui/Contents-amd64.gz
- 6dd53b30f00e790303c1df2b381421be7a55e9d962ea60947e832ac4ca8d05c7             4146 core-userspace-backup-gui/binary-amd64/Packages
- 54b58c6b3feac61ab28d7b019acfad50d0011ad7bd5959326bd19b6ae120bd2e             1808 core-userspace-backup-gui/binary-amd64/Packages.xz
+ 05f784aac85c1a5611f57e6b0c8980d903cc1dc89dc1efb72c7d1be0b39a1c0a             4705 core-userspace-backup-gui/binary-amd64/Packages
+ e4ec4860b7039493560900d83a276adcdc815764b9e6e8a3f55c8d098b7e355d             1972 core-userspace-backup-gui/binary-amd64/Packages.xz
  fe57ac174f7769c6da69f462259868e4ca7e44a7f047dae409d7189a7307cc09            33121 core-userspace-base/Contents-amd64
  29e3c9325d2e627524a5ec1b2d5a48813a481386957fc0d59dfab6b6a86319ba             3604 core-userspace-base/Contents-amd64.gz
  33a098fd534af347cd3ed7fbf3402b3508a85e1344034b3f8d3bb72465bd056d             1355 core-userspace-base/binary-amd64/Packages
@@ -102,7 +102,7 @@ SHA256:
  e08e4d7e1b597c46cbbed39290a713f908e951b1a67c2f4f12c0f51c9fcbe7e0             1570 core-userspace/binary-amd64/Packages
  40f5db0eb3f2334579e81a47475f099c41ff13350492f0bf13ea4bdd59a78678              920 core-userspace/binary-amd64/Packages.xz
 SHA512:
- 9306ce2b5c52faf18555bf393bbbb69bc83b5ac01a8ddf9ab3fc428f9889b1712bac6cbbe7bca303e358c128b683c093a9ebc111c28e29717926374e0b46eaef              327 Release
+ 5604007f92b9ac6ebc53a9ae25dc6442c7653196f7afce3b422887182dde0809c1ca6cd843e99cd9639911c99d8e65cc1c52b5904d016273bda6c3a3633ae603              327 Release
  9285725bf45d6611114c9c191cd0f949bc62cc4388c74a2daa79cd830c23c5ee0d8d7e34be9904b5c4333f9cfac04aaa3cd8a7aec88a66bf723feca81f080572            33121 alt-kernel/Contents-amd64
  d18ba4b67e64377f8c18f041a21dff8795252c8a5a7d0be07dfa27f6a8255b43e9ca64df56a7e0bc156942a97d0eb17963298fedb1e47118950997b51a73ec62             3604 alt-kernel/Contents-amd64.gz
  8235ef73b6201f260e652c2adf0d0f340b86dfd403bd925f54b0863a60b9e0563595b8bbc90f5c8f28b7f288fd0794bb347ed30bd39fc6e330854861d4de9680              600 alt-kernel/binary-amd64/Packages
@@ -115,8 +115,8 @@ SHA512:
  3210d906e23c126492c940e67a00ae93e7062d89ecc0067f1359c8c9ee22426b78cb3e1179519e9a50219a45b23541bc2d34580f0667d3dd6aa76ff0fcfd58a3             1200 core-kernel/binary-amd64/Packages.xz
  c1c25a2c64a5f6d432ba7c9c21e342b276ef3be2700ac2a2eb460a6711d7c91548ab61aaa0a3539b09f77a304a55d0de0fa0536a6ef7068e873c1811ac43bf1d               60 core-userspace-backup-gui/Contents-amd64
  d18ba4b67e64377f8c18f041a21dff8795252c8a5a7d0be07dfa27f6a8255b43e9ca64df56a7e0bc156942a97d0eb17963298fedb1e47118950997b51a73ec62             3604 core-userspace-backup-gui/Contents-amd64.gz
- 900d91bd00c534a3ec61e12951ad98b4a4cc622b1abb8c439fbabfc89baf56cb735bdd9415ac100f34f7487d80f1ef366857c4f83c8839b41f7271df4dc4dfe7             4146 core-userspace-backup-gui/binary-amd64/Packages
- d2ef68533edb7033938f064c431bbc8d41b6ac323b5b962af7fab5abfaba63c74095f6f8b26dbb2eb8ab050a9b17c39bb579ba2180c421fe3e2f67b8c7887a4a             1808 core-userspace-backup-gui/binary-amd64/Packages.xz
+ 98884c57de0f7b39dd2bce65f224c96eb13d6d0d69e41121cee53d9918fc444f1b0833459116c2eff44b3bb0d07f07fafd04138532710ac4874849e803f360c5             4705 core-userspace-backup-gui/binary-amd64/Packages
+ f40141db76cb155e151074a29b226f72ce958ecd6947823b6a7a93541f349499c250ba87f0a21bfb3eec4435461b29f455be860f11d9f270fbc4c3f9976f658d             1972 core-userspace-backup-gui/binary-amd64/Packages.xz
  9285725bf45d6611114c9c191cd0f949bc62cc4388c74a2daa79cd830c23c5ee0d8d7e34be9904b5c4333f9cfac04aaa3cd8a7aec88a66bf723feca81f080572            33121 core-userspace-base/Contents-amd64
  d18ba4b67e64377f8c18f041a21dff8795252c8a5a7d0be07dfa27f6a8255b43e9ca64df56a7e0bc156942a97d0eb17963298fedb1e47118950997b51a73ec62             3604 core-userspace-base/Contents-amd64.gz
  369776e788e1194c7ed569ed8b9639c87f115f24c1f5434d7f126519143ec6ec15cea7d79afa14cbd7b9e315a3fbf061bc3e372f492ce8db3f8feb4777353bea             1355 core-userspace-base/binary-amd64/Packages
