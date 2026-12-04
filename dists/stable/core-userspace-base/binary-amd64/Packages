@@ -40,3 +40,17 @@ Section: standard
 Priority: required
 Description: Neovim text editor.
 
+Package: tridentu2-release
+Version: 1.5.0
+Architecture: all
+Essential: yes
+Maintainer: Tridentu Group <tridentugroup@gmail.com>
+Filename: pool/core-userspace-base/tridentu2-release_1.5.0_amd64.deb
+Size: 16568
+MD5sum: 06e771789454b9b36073a924131642cc
+SHA1: 410d48bdb67660b208d120c7d8566ecef85f105e
+SHA256: e4b4e67e946a80efedcc2ef7201e82405483522cdea90548107f0497bc55ac6e
+Section: base
+Priority: required
+Description: Base release files and APT repository configuration for Tridentu 2 1.5+
+
